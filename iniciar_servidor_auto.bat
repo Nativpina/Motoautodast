@@ -1,0 +1,6 @@
+@echo off
+echo Iniciando servidor Django...
+cd C:\DJANGO\MotoAutoDust-1\MotoAutoDust-1
+echo Activando entorno virtual...
+powershell -ExecutionPolicy Bypass -Command ".\venv\Scripts\Activate.ps1; start http://localhost:8000/; python manage.py runserver"
+pause
